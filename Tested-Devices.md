@@ -13,5 +13,5 @@ Official SteamVR bindings also exist for them.
 * Oculus/Meta Quest Controllers
 
 **Fullbody Tracking:**
-* Vive Tracker (1.0/2.0/3.0)
+* 3 x Vive Trackers (1.0/2.0/3.0)
 * HaritoraX
