@@ -1,6 +1,6 @@
 The majority of VR headsets and controller combinations should work with GTVR.
 <br>However, the following devices are officially confirmed to be tested and working.
-Official SteamVR bindings also exist for them.
+<br>Official SteamVR bindings also exist for them.
 
 **Headsets:**
 * Valve Index
