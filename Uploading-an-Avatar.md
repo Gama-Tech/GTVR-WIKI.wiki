@@ -27,8 +27,7 @@ Ensure all of the files are selected then click Import.
 
 3.
 ![image](https://user-images.githubusercontent.com/80988054/181561992-7b6e7bf5-79bb-4539-80b8-101b0093634f.png)
-Once imported, please allow a minute for the SDK to set up your project.
-When "Checkup Complete!" is printed in the Console you're all set up!
+Once imported, please allow a minute for the SDK to set up your project.<br>When "Checkup Complete!" is printed in the Console you're all set up!
 
 3. At the top of Unity, click "Gama-Tech" then "Avatar Upload Window"
 4. In the upload window, log into your Gama-Tech Account. You can create one here if needed: [Gama-Tech](https://www.gama.tech)
