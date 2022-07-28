@@ -23,7 +23,7 @@
 1. Download the GTVR SDK here:
 2. 
 ![image](https://user-images.githubusercontent.com/80988054/181554744-54875b0b-0f04-43c4-82d9-7b8e330991b2.png)
-Double-click the downloaded file to open the Import window.
+<br>Double-click the downloaded file to open the Import window.
 Ensure all of the files are selected then click Import.
 
 3.
