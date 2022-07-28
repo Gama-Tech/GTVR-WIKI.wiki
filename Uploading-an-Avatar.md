@@ -11,9 +11,8 @@
 ### Creating a Unity Project:
 
 1. Open Unity Hub and select "New Project".
-2. Ensure "Editor Version" is 2021 LTS, and select "3D (URP)" for the project template.
-3. Click "Download Template"
-4. Once the download is complete, enter a project name (eg. "GTVR Avatar") and click "Create Project".
+2. Ensure "Editor Version" is 2021 LTS, and select "3D" for the project template.
+3. Enter a project name (eg. "GTVR Avatar") and click "Create Project".
 
 
 ***
