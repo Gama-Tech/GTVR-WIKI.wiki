@@ -20,14 +20,12 @@
 
 ### Installing the GTVR SDK:
 
-1. Download the GTVR SDK here:
-2. Double-click the downloaded file to open the Import window.
-Ensure all of the files are selected then click Import.
+1. Download the GTVR SDK here: LINK NOT YET AVAILABLE
+2. Double-click the downloaded file to open the Import window.<br>
+Ensure all of the files are selected then click Import.<br><br>
 ![image](https://user-images.githubusercontent.com/80988054/181554744-54875b0b-0f04-43c4-82d9-7b8e330991b2.png)
 
-3.
-![image](https://user-images.githubusercontent.com/80988054/181561992-7b6e7bf5-79bb-4539-80b8-101b0093634f.png)
-Once imported, please allow a minute for the SDK to set up your project.<br>When "Checkup Complete!" is printed in the Console you're all set up!
+3. Once imported, please allow a minute for the SDK to set up your project.<br>When "Checkup Complete!" is printed in the Console you're all set up!<br><br>![image](https://user-images.githubusercontent.com/80988054/181561992-7b6e7bf5-79bb-4539-80b8-101b0093634f.png)
 
 3. At the top of Unity, click "Gama-Tech" then "Avatar Upload Window"
 4. In the upload window, log into your Gama-Tech Account. You can create one here if needed: [Gama-Tech](https://www.gama.tech)
