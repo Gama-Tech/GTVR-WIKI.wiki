@@ -1,4 +1,4 @@
-### Installing Unity:
+# Installing Unity:
 
 1. Download and install the Unity Hub: [https://unity3d.com/get-unity/download](https://unity3d.com/get-unity/download)
 2. Once the Unity Hub is installed, click here to download the current GTVR Unity version: [Unity 2021 LTS](unityhub://2021.3.5f1/40eb3a945986)
@@ -8,7 +8,7 @@
 ***
 
 
-### Creating a Unity Project:
+# Creating a Unity Project:
 
 1. Open Unity Hub and select "New Project".
 2. Ensure "Editor Version" is 2021 LTS, and select "3D" for the project template.
@@ -18,7 +18,7 @@
 ***
 
 
-### Installing the GTVR SDK:
+# Installing the GTVR SDK:
 
 1. Download the GTVR SDK here: LINK NOT YET AVAILABLE
 2. Double-click the downloaded file to open the Import window.<br>
