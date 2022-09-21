@@ -27,8 +27,16 @@
 Ensure all of the files are selected then click Import.<br><br>
 ![image](https://user-images.githubusercontent.com/80988054/191518842-3f41d352-ae08-4dab-ae24-1e7e5d19a3a1.png)
 
-3. Once imported, please allow a minute for the SDK to set up your project.<br>When "Checkup Complete!" is printed in the Console you're all set up!<br><br>
+3. Once imported, the SDK will check your project to ensure it's set up properly and open the Project Setup window if any changes are needed.<br>
+As this is the first time opening your project, you'll need the OpenXR package.<br>
+Simply click the available buttons on the Project Setup window to automatically make any necessary changes.
+![image](https://user-images.githubusercontent.com/80988054/191522109-111411e6-3dc7-4cd1-9694-634709fddab4.png)
+<br><br>
+If you get the following warning, click "No".<br>
+![image](https://user-images.githubusercontent.com/80988054/191523020-4683e3b3-a57d-4f9b-b57c-bc8c7197977b.png)
 
 
-You're now ready to build content for GTVR!
+4. You're now ready to build content for GTVR!<br><br>
+![image](https://user-images.githubusercontent.com/80988054/191523880-1e7cbd1d-7ebf-492b-b853-e095d4223b36.png)
+
 
