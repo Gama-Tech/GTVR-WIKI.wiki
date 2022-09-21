@@ -43,9 +43,9 @@ Lastly we need to add a Spawn Point to tell GTVR where players should spawn into
 * In the Hierarchy window, click the **"+"** icon and select **"GTVR -> Create World Spawn"**<br>
 <br>![image](https://user-images.githubusercontent.com/80988054/191533605-cc6619bb-9da3-45d0-b589-71acb679af4e.png)
 
-<br>
 The World Spawn should now appear in your scene like so:
-<br>![](https://user-images.githubusercontent.com/80988054/191534755-494adbeb-32d9-4e24-bd63-97c8ed8282a8.png)
+<br>![image](https://user-images.githubusercontent.com/80988054/191534755-494adbeb-32d9-4e24-bd63-97c8ed8282a8.png)
+
 
 <br> The circle represents the position that players will spawn in at.<br>
 The arrow represents the direction they'll face when they spawn in.<br>
