@@ -28,7 +28,7 @@ Now it's time to set up the basic components needed for a world!<br>
 You can see everything within a Scene in the Hierarchy window.<br>
 You should see a **"Main Camera"** and a **"Directional Light"** that Unity has added by default.
 
-Firstly, we need to remove the **"Main Camrea"** from the Scene.<br>
+Firstly, we need to remove the **"Main Camera"** from the Scene.<br>
 It isn't necessary and must be removed before the SDK will allow you to upload the world.<br>
 * Right-click on **"Main Camera"** and click **"Delete"**<br>
 <br>![image](https://user-images.githubusercontent.com/80988054/191533087-f997be8f-8b79-417c-95a6-2e3dbc41a9e3.png)
