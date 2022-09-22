@@ -1,7 +1,7 @@
 # Installing Unity:
 
 1. Download and install Unity Hub: [https://unity3d.com/get-unity/download](https://unity3d.com/get-unity/download)
-2. To install Unity Editor, select the latest 2021 LTS version and click "Unity Hub": [Unity Downloads](https://unity3d.com/unity/qa/lts-releases)
+2. To install Unity Editor, select **Unity 2021.3.6f1** version and click "Unity Hub": [Unity Downloads](https://unity3d.com/unity/qa/lts-releases)
 
 
 
@@ -11,7 +11,7 @@
 # Creating a Unity Project:
 
 1. Open Unity Hub and select "New Project".
-2. Ensure "Editor Version" is 2021 LTS, and select "3D (URP)" for the project template (You'll need to download the template if it's your first project).
+2. Ensure "Editor Version" is 2021.3.6f1, and select "3D (URP)" for the project template (You'll need to download the template if it's your first project).
 3. Enter a project name (eg. "GTVR Project") and click "Create Project".
 
 ![image](https://user-images.githubusercontent.com/80988054/191520310-ae5c6cc9-488e-4f3c-88bb-8ed72c3bdf9f.png)
