@@ -40,3 +40,4 @@ If you get the following warning, click "No".<br>
 ![image](https://user-images.githubusercontent.com/80988054/191523880-1e7cbd1d-7ebf-492b-b853-e095d4223b36.png)
 
 
+To create your first world, move on to the next guide here: https://github.com/Gama-Tech/GTVR-WIKI/wiki/Creating-a-World
