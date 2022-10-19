@@ -5,7 +5,8 @@
 This page will guide you through creating a basic world and uploading it to GTVR.<br>
 This guide assumes you've just completed the [Setting up the development environment](https://github.com/Gama-Tech/GTVR-WIKI/wiki/Setting-up-the-development-environment) guide.
 
-<br>**Note:**<br>There are plans to add a networked scripting language to GTVR later on.<br>As it's currently only in the alpha stage this is still a while off.
+<br>**Note:**<br>There are plans to add a networked scripting language to GTVR later on.<br>As GTVR is currently only in the alpha stage this is still a while off.<br>
+Basic networked components such as video players and buttons will come first.
 ## Creating the Scene
 In Unity, a "Scene" is essentially a collection of 3D assets that make up your World. Each Scene is it's own World.<br>
 A Unity project can contain multiple scenes, so you can work on more than one World per project.
