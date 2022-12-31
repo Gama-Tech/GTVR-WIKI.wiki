@@ -1,7 +1,7 @@
 # Installing Unity:
 
 1. Download and install Unity Hub: [https://unity3d.com/get-unity/download](https://unity3d.com/get-unity/download)
-2. To install Unity Editor, select **Unity 2021.3.6f1** version and click "Unity Hub": [Unity Downloads](https://unity3d.com/unity/qa/lts-releases)
+2. To install Unity Editor, select **Unity 2021.3.16f1** version and click "Unity Hub": [Unity Downloads](https://unity3d.com/unity/qa/lts-releases)
 
 
 
